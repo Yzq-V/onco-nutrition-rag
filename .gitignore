@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+models/
+vector_store/
+logs/
+.venv/
+venv/
+*.db
+*.sql
+*.pkl
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,20 @@
+{
+  "deepseek": {
+    "api_key": "YOUR_DEEPSEEK_API_KEY",
+    "model": "deepseek-chat",
+    "base_url": "https://api.deepseek.com",
+    "max_tokens": 2000,
+    "temperature": 0.3,
+    "timeout": 30
+  },
+  "database": {
+    "path": "db/medical_nutrition.db",
+    "backup_path": "db/backups/"
+  },
+  "system": {
+    "hospital_name": "智能营养评估系统",
+    "doctor_name": "AI营养助手",
+    "language": "zh-CN",
+    "log_level": "INFO"
+  }
+}
